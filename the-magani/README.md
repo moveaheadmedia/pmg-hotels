@@ -37,4 +37,4 @@ Pushing to `main` puts this page live automatically. See "Making a change" in th
 
 ## Before launch
 
-The pre-launch checklist in `../the-bandha/DEVELOPER-HANDOFF.md` applies to this page too: replacing placeholder reviews, confirming prices and offers with the hotel, self-hosting images, adding a favicon, and cross-browser QA.
+The pre-launch checklist in `../the-bandha/DEVELOPER-HANDOFF.md` applies to this page too: confirming prices and offers with the hotel, self-hosting images, adding a favicon, and cross-browser QA. The review quotes are real Google reviews since 16 Nov 2026.

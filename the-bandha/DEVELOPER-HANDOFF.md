@@ -39,7 +39,7 @@ Live on https://discoverpmgbali.com/, deployed automatically from `main`. See "M
 - [ ] **Fonts:** Trajan Pro is the brand heading font. If the client holds a web licence, self-host it; the CSS already lists it first. Otherwise Cinzel is the fallback.
 - [x] **Head tags:** `noindex` added (paid traffic only).
 - [ ] **Placeholder content to replace:**
-  - [ ] 3 guest review quotes (search for `Verified guest review`). Use real, attributed reviews only.
+  - [x] 3 guest review quotes on each page: real 5-star Google reviews, quoted word for word and attributed (16 Nov 2026). Swap them only for other real, attributed reviews.
   - [ ] `OFFER_END` for the 10.10 countdown, using the real end date from the hotel.
   - [ ] **Prices and offers:** confirm they're current. They were taken from thebandha.com on 14 Oct 2026.
   - [ ] **Direct vs booking-sites table:** have the hotel confirm each perk is direct-only.

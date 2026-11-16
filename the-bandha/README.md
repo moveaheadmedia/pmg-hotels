@@ -40,4 +40,4 @@ Pushing to `main` puts this page live automatically. See "Making a change" in th
 
 ## Before launch
 
-Work through the checklist in `DEVELOPER-HANDOFF.md`. The main open items are replacing placeholder reviews, confirming prices and offers with the hotel, self-hosting images, and cross-browser QA.
+Work through the checklist in `DEVELOPER-HANDOFF.md`. The main open items are confirming prices and offers with the hotel, self-hosting images, and cross-browser QA. The review quotes are real Google reviews since 16 Nov 2026.
